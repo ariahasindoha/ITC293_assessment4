@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Newsletter signup form for Doha Tech Corporation">
+    <meta name="keywords" content="portfolio, student, IT, web design, HTML, CSS, JavaScript">
+    <meta name="author" content="Aria Hasin Doha">
+    <title>Newsletter Signup | Aria Hasin Doha</title>
+    <link rel="stylesheet" href="css/portfolio.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body onload="showWelcome()">
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.png" alt="Aria Hasin Doha logo" class="logo">
+        </div>
+        <h1>Aria Hasin Doha</h1>
+        <p>Information Technology Student Portfolio</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="web_development_skills.html">Web Development</a>
+        <a href="communication_skills.html">Communication</a>
+        <a href="problem_solving_skills.html">Problem Solving</a>
+        <a href="teamwork_skills.html">Teamwork</a>
+        <a href="javascriptpage.html">Newsletter Form</a>
+    </nav>
+
+    <main>
+        <section class="card form-card">
+            <h2>Doha Tech Corporation/Ltd. - Newsletter Signup</h2>
+            <p class="required-note">Please complete the form below. Fields marked with * are required data.</p>
+            <form id="newsletterForm" action="https://httpbin.org/post" method="post" onsubmit="return validateForm()">
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" maxlength="60" placeholder="Enter your first name">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" maxlength="60" placeholder="Enter your last name">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" maxlength="60" placeholder="example@email.com" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Age Range</legend>
+                    <label><input type="radio" name="age" value="15-25" required> 15-25</label>
+                    <label><input type="radio" name="age" value="26-35"> 26-35</label>
+                    <label><input type="radio" name="age" value="36-45"> 36-45</label>
+                    <label><input type="radio" name="age" value="46-55"> 46-55</label>
+                    <label><input type="radio" name="age" value="55+"> 55+</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Services You Are Interested In</legend>
+                    <label><input type="checkbox" name="services" value="web-design"> Web Design</label>
+                    <label><input type="checkbox" name="services" value="mobile-apps"> Mobile Applications</label>
+                    <label><input type="checkbox" name="services" value="cyber-security"> Cyber Security</label>
+                    <label><input type="checkbox" name="services" value="cloud-services"> Cloud Services</label>
+                    <label><input type="checkbox" name="services" value="technical-support"> Technical Support</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Comments</legend>
+                    <label for="comments">Please write any questions or comments below:</label>
+                    <textarea id="comments" name="comments" cols="60" rows="3" placeholder="Write your comments here"></textarea>
+                </fieldset>
+                <div class="form-buttons">
+                    <input type="submit" value="Submit Form" class="main-button">
+                    <input type="reset" value="Reset Form" class="reset-button">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact: ariahasindoha@example.com</p>
+        <p>&copy; 2026 Aria Hasin Doha. All rights reserved.</p>
+    </footer>
+</body>
+</html>
